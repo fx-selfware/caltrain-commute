@@ -74,4 +74,4 @@ This project isn't affiliated with or endorsed by Caltrain. Timetable data comes
 
 ## License
 
-[MIT](LICENSE). The Overpass font files in `fonts/` are under the SIL Open Font License 1.1 ([`fonts/OFL.txt`](fonts/OFL.txt)).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). The Overpass font files in `fonts/` are under the SIL Open Font License 1.1 ([`fonts/OFL.txt`](fonts/OFL.txt)).
