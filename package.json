@@ -1,6 +1,7 @@
 {
   "name": "caltrain-commute",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Tests for the Caltrain Commute page. The app itself has no build step or dependencies.",
   "scripts": {
     "test": "bddgen && playwright test"
